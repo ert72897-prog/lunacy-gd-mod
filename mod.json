@@ -1,0 +1,29 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "grom.lunacy-hypermaster",
+    "name": "Lunacy HyperMaster",
+    "version": "v1.0.0",
+    "developer": "Гром",
+    "description": "Lunacy ClickGUI (Insert) - Leaderboard #1, Elder Mod Badge, Full Garage & Mega Hack Tweaks for GD 2.2091",
+    "settings": {
+        "leaderboard-rank": {
+            "type": "int",
+            "name": "Leaderboard Rank",
+            "description": "Rank shown in profile (1 = Gold Trophy #1)",
+            "default": 1,
+            "min": 1,
+            "max": 999999
+        },
+        "mod-badge": {
+            "type": "int",
+            "name": "Mod Badge Level",
+            "description": "0 = None, 1 = Mod, 2 = Elder Mod, 3 = Leaderboard Mod",
+            "default": 2,
+            "min": 0,
+            "max": 3
+        }
+    }
+}
